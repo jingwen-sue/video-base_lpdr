@@ -1,0 +1,48 @@
+name: lpdr2019env
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+
+dependencies:
+
+  # Python
+  - python=3.10
+
+
+  # PyTorch CUDA
+  - pytorch=2.3.1
+  - torchvision=0.18.1
+  - torchaudio=2.3.1
+  - pytorch-cuda=12.1
+
+
+  # 基础科学计算
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+
+
+  # 图像处理
+  - opencv
+  - pillow
+
+
+  # 工具
+  - tqdm
+  - pyyaml
+  - seaborn
+
+
+  # pip安装
+  - pip
+
+  - pip:
+      - ultralytics==8.3.0
+      - albumentations
+      - thop

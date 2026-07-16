@@ -1,0 +1,12 @@
+path: /home/lxq/space_wt/jingwensu/video-base_lpdr/YOLO/CCPD2019_YOLOformat
+train:
+ images/train
+
+val:
+ images/val
+
+test:
+ images/test
+
+names:
+ 0: license_plate

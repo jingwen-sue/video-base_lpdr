@@ -1,0 +1,80 @@
+# ============================================================
+# Datasets and generated labels
+# ============================================================
+
+# Raw CCPD dataset (directory or symlink)
+/CCPD2019
+/CCPD2019/
+
+# Generated datasets
+/Corner_dataset/
+/YOLO/CCPD2019_YOLOformat/
+/LPRNet_Pytorch/LP_dataset*/
+/LPRNet_Pytorch/data/test/
+
+# Other commonly used local dataset directories
+**/datasets/
+**/dataset/
+
+
+# ============================================================
+# Training, validation and inference outputs
+# ============================================================
+
+# Ultralytics and experiment output directories
+**/runs/
+**/exp/
+**/experiments/
+**/outputs/
+**/output/
+**/pipeline_results/
+**/test_results/
+**/test_visualizations/
+**/test_evaluations/
+**/detect_results/
+
+# Generated result summaries and logs
+/test_results.txt
+**/detect_result*.txt
+**/*_test_results.txt
+**/train*.log
+**/events.out.tfevents.*
+**/wandb/
+
+
+# ============================================================
+# Model weights and checkpoints
+# ============================================================
+
+**/weights/
+**/checkpoints/
+**/checkpoint/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+
+# ============================================================
+# Python and local development files
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
